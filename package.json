@@ -45,7 +45,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.14.0",
+      "version": "12.30.1",
       "onFail": "download"
     }
   },
@@ -70,12 +70,12 @@
     "@sxzz/prettier-config": "^2.3.3",
     "@sxzz/test-utils": "^0.5.19",
     "@types/node": "^26.6.5",
-    "@typescript/native-preview": "npm:typescript@~7.0.2",
+    "@typescript/native-preview": "npm:typescript@~7.1.0",
     "bumpp": "^12.3.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.12.0",
     "prettier": "^3.9.10",
-    "rolldown": "1.2.14",
+    "rolldown": "1.5.1",
     "rollup": "^4.64.5",
     "tsdown": "^0.23.1",
     "tsdown-preset-sxzz": "^0.7.1",
